@@ -237,6 +237,8 @@ Abre http://localhost:5000/api/estado. El resultado esperado es:
 ```
 
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
+<img width="430" height="139" alt="image" src="https://github.com/user-attachments/assets/a185c1d2-1716-4344-aff4-dc21a5b7e501" />
+
 
 ### Paso 4.3. Registrar una empresa
 
