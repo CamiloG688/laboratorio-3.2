@@ -188,6 +188,9 @@ ecored-oracle/
 └── .dockerignore
 ```
 
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/91ae98e4-3643-45ec-81c5-69225ac6f942" />
+
+
 `frontend/` contiene la interfaz; `app.py` contiene el backend; `requirements.txt` contiene las dependencias. No se requiere programar el frontend ni el backend.
 
 ## Fase 3. Configurar la conexión a Oracle
