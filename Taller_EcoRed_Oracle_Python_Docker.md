@@ -317,6 +317,8 @@ docker images
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
 ### Paso 5.3. Ejecutar el contenedor
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/29426d59-d8b8-43c4-b2fa-c74bdb5c8b33" />
+
 
 ```powershell
 docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env ecored-oracle:v1
@@ -327,6 +329,7 @@ docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env eco
 ### Paso 5.4. Probar la aplicación
 
 Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los registros existentes y registra otra empresa y otro material. Verifica los nuevos datos en Oracle con las consultas del paso 4.5.
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/c60b97aa-9bbd-4311-8d03-2aecaf4bd8d9" />
 
 ### Paso 5.5. Comprobar la persistencia de los datos
 
